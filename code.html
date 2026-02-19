@@ -1,0 +1,618 @@
+<!DOCTYPE html>
+
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Travel Solutions - Luxury Travel Packages</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#ff6a00",
+                        "primary-dark": "#e65f00",
+                        "primary-light": "#fff0e5",
+                        "background-light": "#fcfaf8",
+                        "background-dark": "#23170f",
+                        "text-main": "#1d130c",
+                        "text-muted": "#6b5c54",
+                    },
+                    fontFamily: {
+                        "display": ["Inter", "sans-serif"],
+                        "body": ["Inter", "sans-serif"],
+                    },
+                    borderRadius: { "DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "2xl": "1rem", "full": "9999px" },
+                },
+            },
+        }
+    </script>
+<style>
+        body {
+            font-family: 'Inter', sans-serif;
+        }
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        /* Smooth scrolling */
+        html {
+            scroll-behavior: smooth;
+        }
+    </style>
+</head>
+<body class="bg-background-light dark:bg-background-dark text-text-main dark:text-white font-display antialiased overflow-x-hidden">
+<!-- Navbar -->
+<nav class="fixed top-0 w-full z-50 bg-background-light/95 dark:bg-background-dark/95 backdrop-blur-md border-b border-[#f4ece6] dark:border-white/10 transition-all duration-300">
+<div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+<div class="flex justify-between items-center h-20">
+<!-- Logo -->
+<div class="flex items-center gap-2">
+<div class="flex items-center justify-center w-10 h-10 rounded-lg bg-primary/10 text-primary">
+<span class="material-symbols-outlined text-2xl">travel_explore</span>
+</div>
+<span class="text-xl font-bold tracking-tight">Travel Solutions</span>
+</div>
+<!-- Desktop Links -->
+<div class="hidden md:flex items-center gap-8">
+<a class="text-sm font-medium hover:text-primary transition-colors" href="#">Home</a>
+<a class="text-sm font-medium hover:text-primary transition-colors" href="#packages">Packages</a>
+<a class="text-sm font-medium hover:text-primary transition-colors" href="#about">About Us</a>
+<a class="text-sm font-medium hover:text-primary transition-colors" href="#testimonials">Testimonials</a>
+<a class="text-sm font-medium hover:text-primary transition-colors" href="#contact">Contact</a>
+</div>
+<!-- CTA Button -->
+<div class="hidden md:block">
+<button class="bg-primary hover:bg-primary-dark text-white text-sm font-bold px-6 py-2.5 rounded-lg transition-all duration-300 shadow-lg shadow-primary/25 hover:shadow-primary/40">
+                        View Packages
+                    </button>
+</div>
+<!-- Mobile Menu Button -->
+<div class="md:hidden flex items-center">
+<button class="text-text-main dark:text-white hover:text-primary">
+<span class="material-symbols-outlined">menu</span>
+</button>
+</div>
+</div>
+</div>
+</nav>
+<!-- Hero Section -->
+<section class="relative h-screen min-h-[600px] flex items-center justify-center overflow-hidden">
+<!-- Background Image -->
+<div class="absolute inset-0 z-0">
+<img alt="A breathtaking view of a serene lake in Switzerland with mountains in the background" class="w-full h-full object-cover" data-alt="Scenic landscape of Swiss lake and mountains" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAEM93RkiXRmqbki9QgbBRSOrkU4IYfvfACDgvEKdh82dAx-MzEHMQNgV6fTx6iuytU0qNhlpE7pFYZRj1cJGV6b1hisvscjJhA19l911zG-wWaiyX9psHsLBN00FxwcJWWAT_Ig2W2oRPLKMpzmafrNvPY7GXFcDa7Q4L7GKyN38sdknHwWnNmw3GTO8Alu17wh2voK2YOILyTZwFFviKUkQO-O47DuHOTx94Z3iVMg9bGgErC50aBgQLpWLDs5MfavHzQ_gDrsE0"/>
+<div class="absolute inset-0 bg-gradient-to-b from-black/60 via-black/40 to-black/60"></div>
+</div>
+<!-- Content -->
+<div class="relative z-10 container mx-auto px-4 text-center">
+<h1 class="text-4xl md:text-6xl lg:text-7xl font-black text-white leading-tight mb-6 tracking-tight drop-shadow-lg">
+                Discover The World <br/>With <span class="text-primary">Travel Solutions</span>
+</h1>
+<p class="text-lg md:text-xl text-white/90 max-w-2xl mx-auto mb-10 font-medium leading-relaxed drop-shadow-md">
+                Experience luxury travel with our curated packages designed for your ultimate comfort. Let us handle the details while you make the memories.
+            </p>
+<div class="flex flex-col sm:flex-row gap-4 justify-center items-center">
+<a class="w-full sm:w-auto bg-primary hover:bg-primary-dark text-white text-base font-bold px-8 py-4 rounded-lg transition-all duration-300 shadow-xl shadow-primary/30 transform hover:-translate-y-1" href="#packages">
+                    View Packages
+                </a>
+<a class="w-full sm:w-auto bg-white/10 backdrop-blur-md hover:bg-white text-white hover:text-background-dark border border-white/30 text-base font-bold px-8 py-4 rounded-lg transition-all duration-300" href="#contact">
+                    Contact Us
+                </a>
+</div>
+</div>
+<!-- Scroll Indicator -->
+<div class="absolute bottom-10 left-1/2 -translate-x-1/2 animate-bounce hidden md:block text-white/70">
+<span class="material-symbols-outlined text-4xl">keyboard_arrow_down</span>
+</div>
+</section>
+<!-- About Section -->
+<section class="py-20 md:py-32 bg-background-light dark:bg-background-dark" id="about">
+<div class="container mx-auto px-4">
+<div class="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
+<!-- Image Collage -->
+<div class="relative grid grid-cols-2 gap-4">
+<div class="space-y-4 mt-8">
+<img alt="Traveler looking at a beautiful mountain lake" class="rounded-2xl shadow-lg w-full h-48 md:h-64 object-cover" data-alt="Person enjoying mountain view" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDQVMQWPp0dCtXyCVNO96SH1Fep6bjmkb4qMmYmevMhvlpcy225Lu7hi2Zjw5fkJzcSq6C2zd3oS7-XD2h_odzUJeTafxoSQxe4ynZ9KNOFoZnccuKTMsfhZBhn6HTxNnVAOjBR2nPhk7Q0C3hna_75eUp3Cl87_akGMcDHw1_FaSsN56s7sY7SkgGv9JeQ2SwBoT_xukIN1SRnjAMWczEWH7kqqRGxmOG2ZnpKAO9KUX9XEfr2OczcUtxdcNqm2Zgk84W3Sk92BsI"/>
+<img alt="Palm trees under a sunny sky" class="rounded-2xl shadow-lg w-full h-32 md:h-40 object-cover" data-alt="Sunny tropical palm trees" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBYskxeffV8ykPOIAR5_YsCK4AG5kKPRnKAbQuNwlxyG8r67tWY0a_gCOpQH1LmPotZfC4X4gVu082BJNa0Geq1o3s44UthwEK594mirRvXO1XPG7z_zXI2Zfngs1NyKjtpz-VFWnnzRzFFf-VnQJO5Z0BufOenmMxBF7W9uMxDWviGtJdCZNZTtBaYjs_5_FbK98bNUh2zpIeS-vliTw4IlPdNvv2C7w7EDlZq9ry47x7MbISR4C7v8A2AXYe-6GoTp0BioQiuqd0"/>
+</div>
+<div class="space-y-4">
+<img alt="Woman walking through a tropical garden" class="rounded-2xl shadow-lg w-full h-32 md:h-40 object-cover" data-alt="Woman exploring tropical garden" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDruKiy-63RkaNDg_spwd3zIjt5Sd3oFYfk3_d9Upqdal_uZnCDb9zzmOW-pdqrMTB51haej3fyR8LJvH3MPcjHNedFVMOPhHqJF6tKFbcQEZMa-b4yNBXSeS5TVCPlsWtLCd_aJjZRHFz_eQEg5Jhc9Bpb-P30cHXXAGhtujBV_ADcJ3bJ8ardXYZZSCT2_ZEL0ipbrmXg6NVq58p-6JKGj5C85AYD6xGMNqJs2mIBoEmyQoMXu19GB_0Z0BIUf_klNMlLRsDKMHw"/>
+<img alt="Beautiful beach sunset" class="rounded-2xl shadow-lg w-full h-48 md:h-64 object-cover" data-alt="Serene beach sunset view" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCxS3QNsHwNn6btZqlDZ9KOvHblAF4wXebdS8AqkbAM34n08DaU7nKiTjE-TBm6Y8ID6Rh7R3wemjdQalHPZj1LFfD1Fli9smfF1bTwXNvnUZ3WnVyUaf3rOMSToAb8EyGfQHMpQYNLTUUsvSN0JxXFYfH27t_IPYFB66PXahiFngFcDEpxuW_VHNNUxf2nemgOhnmEbzMJ2PUEetBeMvGwBl7kI3GczHZKwFx-Oez9skbBSv5CRUQ4WLHOw4G19HUAEIJMDfFD2pU"/>
+</div>
+<!-- Decorative Element -->
+<div class="absolute -z-10 -bottom-6 -left-6 w-32 h-32 bg-primary/20 rounded-full blur-2xl"></div>
+</div>
+<!-- Content -->
+<div class="flex flex-col gap-6">
+<div class="inline-flex items-center gap-2 text-primary font-bold uppercase tracking-wider text-sm">
+<span class="w-8 h-[2px] bg-primary"></span> About Us
+                    </div>
+<h2 class="text-4xl md:text-5xl font-black text-text-main dark:text-white leading-tight">
+                        Your Trusted Travel Partner for Over a Decade
+                    </h2>
+<p class="text-lg text-text-muted dark:text-gray-300 leading-relaxed">
+                        With over 10 years of experience in crafting perfect getaways, we don't just sell packages; we create unforgettable narratives for your life's journey. From hidden gems to iconic landmarks, we ensure every moment counts.
+                    </p>
+<div class="grid grid-cols-1 sm:grid-cols-3 gap-6 pt-6">
+<!-- Stat 1 -->
+<div class="flex flex-col gap-2">
+<div class="w-12 h-12 rounded-lg bg-primary/10 flex items-center justify-center text-primary mb-2">
+<span class="material-symbols-outlined text-2xl">calendar_month</span>
+</div>
+<h3 class="text-2xl font-bold text-text-main dark:text-white">10+ Years</h3>
+<p class="text-sm text-text-muted dark:text-gray-400">Experience in luxury travel</p>
+</div>
+<!-- Stat 2 -->
+<div class="flex flex-col gap-2">
+<div class="w-12 h-12 rounded-lg bg-primary/10 flex items-center justify-center text-primary mb-2">
+<span class="material-symbols-outlined text-2xl">groups</span>
+</div>
+<h3 class="text-2xl font-bold text-text-main dark:text-white">5k+ Happy</h3>
+<p class="text-sm text-text-muted dark:text-gray-400">Travelers worldwide</p>
+</div>
+<!-- Stat 3 -->
+<div class="flex flex-col gap-2">
+<div class="w-12 h-12 rounded-lg bg-primary/10 flex items-center justify-center text-primary mb-2">
+<span class="material-symbols-outlined text-2xl">support_agent</span>
+</div>
+<h3 class="text-2xl font-bold text-text-main dark:text-white">24/7</h3>
+<p class="text-sm text-text-muted dark:text-gray-400">Dedicated support team</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Packages Section -->
+<section class="py-20 bg-white dark:bg-background-dark/50" id="packages">
+<div class="container mx-auto px-4">
+<div class="text-center max-w-3xl mx-auto mb-16">
+<span class="text-primary font-bold uppercase tracking-wider text-sm mb-2 block">Top Destinations</span>
+<h2 class="text-3xl md:text-4xl font-black text-text-main dark:text-white mb-4">Popular Packages</h2>
+<p class="text-text-muted dark:text-gray-300 text-lg">Choose from our most requested destinations, hand-picked for the best experiences.</p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+<!-- Card 1: Maldives -->
+<div class="group bg-background-light dark:bg-gray-800 rounded-2xl overflow-hidden shadow-sm hover:shadow-xl transition-all duration-300 hover:-translate-y-1">
+<div class="relative h-64 overflow-hidden">
+<img alt="Overwater bungalows in the Maldives" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110" data-alt="Maldives overwater bungalows" data-location="Maldives" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDiMBVRQQ7FT2d_KqmfNTAr3IVzEQPCrvPRK6aszevpqlUaqAAdyN1XG4nl-QoIeGSzmRZEqcYlK2pfkvHHOO5rCEmpvTu1T6aFndBb4F8Afc1DwBKLV-4fpbkvUkXH92sYyeB_JNgCNGlzwYpNhEbECw-zsYOUh7FQZK0trsLPq3ePppc9MUl6_E_0-w5X70Yq06KxQSppxseMRxz3-QObsQvwoVMQdzH4usN49Qjp29rxKWDl8djg0hF4Vfq2YqAbGyH8rrX4A1s"/>
+<div class="absolute top-4 right-4 bg-white/90 dark:bg-black/80 backdrop-blur px-3 py-1 rounded-full text-xs font-bold text-text-main dark:text-white flex items-center gap-1 shadow-sm">
+<span class="material-symbols-outlined text-sm text-primary">schedule</span> 5 Days
+                        </div>
+</div>
+<div class="p-6">
+<div class="flex justify-between items-start mb-2">
+<h3 class="text-xl font-bold text-text-main dark:text-white">Maldives Paradise</h3>
+<div class="flex items-center text-yellow-500 text-sm font-bold">
+<span class="material-symbols-outlined text-base fill-current">star</span> 4.9
+                            </div>
+</div>
+<p class="text-text-muted dark:text-gray-400 text-sm mb-4 line-clamp-2">Crystal clear waters, overwater villas, and ultimate relaxation awaits you.</p>
+<div class="flex items-center justify-between mt-4 pt-4 border-t border-gray-100 dark:border-gray-700">
+<div>
+<span class="text-xs text-text-muted dark:text-gray-500 uppercase block">Starting from</span>
+<span class="text-lg font-bold text-primary">$1,299</span>
+</div>
+<button class="text-sm font-bold text-text-main dark:text-white bg-gray-100 dark:bg-gray-700 hover:bg-primary hover:text-white dark:hover:bg-primary px-4 py-2 rounded-lg transition-colors">
+                                View Details
+                            </button>
+</div>
+</div>
+</div>
+<!-- Card 2: Europe -->
+<div class="group bg-background-light dark:bg-gray-800 rounded-2xl overflow-hidden shadow-sm hover:shadow-xl transition-all duration-300 hover:-translate-y-1">
+<div class="relative h-64 overflow-hidden">
+<img alt="Scenic view of Oia, Santorini, Greece" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110" data-alt="Santorini Greece architecture" data-location="Europe" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDDVcofqYBT39ytHItxyRJGFSJDyTYvHyfy6qFIOXlMmh8qKR_wMfxi4llAZ-iHpbn1xzSXdqvJ6uSHs5P7AcRfn2EejeAU-X3DfJexSiBsw5OW2LdDvVM0RD5z741z0f0zxZDYznW0BQpo0S7UTTcsTCOGHxakIClADnJseoyayrQkP4dybz7WgODSUUCfYfJMcXGz59wkXt60nkn_nR7mbMJJhYLAnBqJ4NHXYIY13EDVy99hUr4h0vmPc3PJ6RBpmqD9oE2CSRI"/>
+<div class="absolute top-4 right-4 bg-white/90 dark:bg-black/80 backdrop-blur px-3 py-1 rounded-full text-xs font-bold text-text-main dark:text-white flex items-center gap-1 shadow-sm">
+<span class="material-symbols-outlined text-sm text-primary">schedule</span> 10 Days
+                        </div>
+</div>
+<div class="p-6">
+<div class="flex justify-between items-start mb-2">
+<h3 class="text-xl font-bold text-text-main dark:text-white">European Delight</h3>
+<div class="flex items-center text-yellow-500 text-sm font-bold">
+<span class="material-symbols-outlined text-base fill-current">star</span> 4.8
+                            </div>
+</div>
+<p class="text-text-muted dark:text-gray-400 text-sm mb-4 line-clamp-2">Experience the history, culture, and cuisine of France, Italy, and Switzerland.</p>
+<div class="flex items-center justify-between mt-4 pt-4 border-t border-gray-100 dark:border-gray-700">
+<div>
+<span class="text-xs text-text-muted dark:text-gray-500 uppercase block">Starting from</span>
+<span class="text-lg font-bold text-primary">$2,499</span>
+</div>
+<button class="text-sm font-bold text-text-main dark:text-white bg-gray-100 dark:bg-gray-700 hover:bg-primary hover:text-white dark:hover:bg-primary px-4 py-2 rounded-lg transition-colors">
+                                View Details
+                            </button>
+</div>
+</div>
+</div>
+<!-- Card 3: Dubai -->
+<div class="group bg-background-light dark:bg-gray-800 rounded-2xl overflow-hidden shadow-sm hover:shadow-xl transition-all duration-300 hover:-translate-y-1">
+<div class="relative h-64 overflow-hidden">
+<img alt="Burj Khalifa skyline in Dubai" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110" data-alt="Dubai skyline Burj Khalifa" data-location="Dubai" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBVt831XBT33BOsXY2N-hFRvjArMMRDhqwzWvT3md5ZDh51-l5V9-Jx_e5LCUqrbm-zEe4nIz54elZUne4PANZbvhM4CNRUrINbxL-VuKcNO83wGojQZmhpWLUPxHYlaCV8JIk_w6sxMn3XzV3tCHSZNsIxMKRkDJmnycktyiQ87cdWHF_NcJGGRfBJ2Axgowt21kGhTFh_RGR1peTOzOHAw9Ug1f9dJ1__h3DRQKXOUZee-OJnZPNl-5wUCzrHBpWv1oudFzTkNeg"/>
+<div class="absolute top-4 right-4 bg-white/90 dark:bg-black/80 backdrop-blur px-3 py-1 rounded-full text-xs font-bold text-text-main dark:text-white flex items-center gap-1 shadow-sm">
+<span class="material-symbols-outlined text-sm text-primary">schedule</span> 4 Days
+                        </div>
+</div>
+<div class="p-6">
+<div class="flex justify-between items-start mb-2">
+<h3 class="text-xl font-bold text-text-main dark:text-white">Dubai Luxury</h3>
+<div class="flex items-center text-yellow-500 text-sm font-bold">
+<span class="material-symbols-outlined text-base fill-current">star</span> 4.7
+                            </div>
+</div>
+<p class="text-text-muted dark:text-gray-400 text-sm mb-4 line-clamp-2">Desert safaris, futuristic architecture, and world-class shopping experiences.</p>
+<div class="flex items-center justify-between mt-4 pt-4 border-t border-gray-100 dark:border-gray-700">
+<div>
+<span class="text-xs text-text-muted dark:text-gray-500 uppercase block">Starting from</span>
+<span class="text-lg font-bold text-primary">$899</span>
+</div>
+<button class="text-sm font-bold text-text-main dark:text-white bg-gray-100 dark:bg-gray-700 hover:bg-primary hover:text-white dark:hover:bg-primary px-4 py-2 rounded-lg transition-colors">
+                                View Details
+                            </button>
+</div>
+</div>
+</div>
+<!-- Card 4: Bali -->
+<div class="group bg-background-light dark:bg-gray-800 rounded-2xl overflow-hidden shadow-sm hover:shadow-xl transition-all duration-300 hover:-translate-y-1">
+<div class="relative h-64 overflow-hidden">
+<img alt="Traditional temple gate in Bali" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110" data-alt="Bali temple gate landscape" data-location="Bali" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDEmEYghHA-g6gUAuoiY-SolvRj41EjRte9Tl8SeRF7XXQ-vz7be94x8PrgXjALNvxJ4c47e0OzLUt4abfrDXMPwrdHKVdjqaeQOqCDpHvkuXDgac64MXtpMWfi9dGRGxl6QQDe1sfcF2OFVhkAManJt33jx97wsQMnsmX7mJIi4M8agzI5aLUPJsVXFMUjz1FYcZR8yXtBAHITpvRGZtQTGZ01mIV8yZU7NREPtFgs1OPq1QG7PRSmBYfc7myOM1_nfl60tYshb3c"/>
+<div class="absolute top-4 right-4 bg-white/90 dark:bg-black/80 backdrop-blur px-3 py-1 rounded-full text-xs font-bold text-text-main dark:text-white flex items-center gap-1 shadow-sm">
+<span class="material-symbols-outlined text-sm text-primary">schedule</span> 7 Days
+                        </div>
+</div>
+<div class="p-6">
+<div class="flex justify-between items-start mb-2">
+<h3 class="text-xl font-bold text-text-main dark:text-white">Bali Escape</h3>
+<div class="flex items-center text-yellow-500 text-sm font-bold">
+<span class="material-symbols-outlined text-base fill-current">star</span> 4.9
+                            </div>
+</div>
+<p class="text-text-muted dark:text-gray-400 text-sm mb-4 line-clamp-2">Explore ancient temples, lush rice terraces, and vibrant culture in Indonesia.</p>
+<div class="flex items-center justify-between mt-4 pt-4 border-t border-gray-100 dark:border-gray-700">
+<div>
+<span class="text-xs text-text-muted dark:text-gray-500 uppercase block">Starting from</span>
+<span class="text-lg font-bold text-primary">$999</span>
+</div>
+<button class="text-sm font-bold text-text-main dark:text-white bg-gray-100 dark:bg-gray-700 hover:bg-primary hover:text-white dark:hover:bg-primary px-4 py-2 rounded-lg transition-colors">
+                                View Details
+                            </button>
+</div>
+</div>
+</div>
+<!-- Card 5: Kashmir -->
+<div class="group bg-background-light dark:bg-gray-800 rounded-2xl overflow-hidden shadow-sm hover:shadow-xl transition-all duration-300 hover:-translate-y-1">
+<div class="relative h-64 overflow-hidden">
+<img alt="Mountains and lake in Kashmir" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110" data-alt="Kashmir mountains and lake" data-location="Kashmir" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCPj9UW_vVoXRRSWBWWI2mxvckBXQ-2KYvqZH7fGko7e9VHj0-ZxN6hYEW_NAuVjxzQsqK_nqAMaSAQSb-8cZsiTWN5DzDQJ9Gm53YlMuujIY7c4QcCfWw7UWjWE-4eqmuHznsHf6yMF0nVkrmuQHzcH7UjqzTPxXKcJEV1MMAMOd250sF20rQ5TrL9sRx6cGmyLxVfjNBVnjswHEQ5X3wWs-nA1KUP-2WU2BmCwpJsy1xEXHEAhRi7Uaizyg8EoN3kvrqIpMKmyJQ"/>
+<div class="absolute top-4 right-4 bg-white/90 dark:bg-black/80 backdrop-blur px-3 py-1 rounded-full text-xs font-bold text-text-main dark:text-white flex items-center gap-1 shadow-sm">
+<span class="material-symbols-outlined text-sm text-primary">schedule</span> 6 Days
+                        </div>
+</div>
+<div class="p-6">
+<div class="flex justify-between items-start mb-2">
+<h3 class="text-xl font-bold text-text-main dark:text-white">Magical Kashmir</h3>
+<div class="flex items-center text-yellow-500 text-sm font-bold">
+<span class="material-symbols-outlined text-base fill-current">star</span> 4.6
+                            </div>
+</div>
+<p class="text-text-muted dark:text-gray-400 text-sm mb-4 line-clamp-2">Houseboats on Dal Lake, snow-capped peaks, and breathtaking valleys.</p>
+<div class="flex items-center justify-between mt-4 pt-4 border-t border-gray-100 dark:border-gray-700">
+<div>
+<span class="text-xs text-text-muted dark:text-gray-500 uppercase block">Starting from</span>
+<span class="text-lg font-bold text-primary">$699</span>
+</div>
+<button class="text-sm font-bold text-text-main dark:text-white bg-gray-100 dark:bg-gray-700 hover:bg-primary hover:text-white dark:hover:bg-primary px-4 py-2 rounded-lg transition-colors">
+                                View Details
+                            </button>
+</div>
+</div>
+</div>
+<!-- Card 6: Thailand -->
+<div class="group bg-background-light dark:bg-gray-800 rounded-2xl overflow-hidden shadow-sm hover:shadow-xl transition-all duration-300 hover:-translate-y-1">
+<div class="relative h-64 overflow-hidden">
+<img alt="Traditional longtail boat in Thailand" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110" data-alt="Thailand longtail boat beach" data-location="Thailand" src="https://lh3.googleusercontent.com/aida-public/AB6AXuD4Vbt2BjCbmTPAIWDUnzKaWSP2kGSN3wNjwoAcD_Y6ULHsTYlOxLThMqBqexVf6wPIRM3eWbyWuWLbZnu9ce-uvjUj1PrS1OHYsAAZ9-5_d901i3vP7gIsPdZJIrVHZ6Vqcv1K7k0d388EBrQkczvFwT6vfYOavsUgoH7D1knAqYYyEt5SPhlh_e2YWkAnYH4iMTeadRueDer7l6IqLbGwqz8fYjp5Gl6pQnKivK6owneF1WpT8RdlImxNws45vJJX4aAnmiWULno"/>
+<div class="absolute top-4 right-4 bg-white/90 dark:bg-black/80 backdrop-blur px-3 py-1 rounded-full text-xs font-bold text-text-main dark:text-white flex items-center gap-1 shadow-sm">
+<span class="material-symbols-outlined text-sm text-primary">schedule</span> 8 Days
+                        </div>
+</div>
+<div class="p-6">
+<div class="flex justify-between items-start mb-2">
+<h3 class="text-xl font-bold text-text-main dark:text-white">Tropical Thailand</h3>
+<div class="flex items-center text-yellow-500 text-sm font-bold">
+<span class="material-symbols-outlined text-base fill-current">star</span> 4.8
+                            </div>
+</div>
+<p class="text-text-muted dark:text-gray-400 text-sm mb-4 line-clamp-2">Street food in Bangkok, cultural heritage in Chiang Mai, and Phuket beaches.</p>
+<div class="flex items-center justify-between mt-4 pt-4 border-t border-gray-100 dark:border-gray-700">
+<div>
+<span class="text-xs text-text-muted dark:text-gray-500 uppercase block">Starting from</span>
+<span class="text-lg font-bold text-primary">$1,099</span>
+</div>
+<button class="text-sm font-bold text-text-main dark:text-white bg-gray-100 dark:bg-gray-700 hover:bg-primary hover:text-white dark:hover:bg-primary px-4 py-2 rounded-lg transition-colors">
+                                View Details
+                            </button>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Why Choose Us -->
+<section class="py-20 bg-background-light dark:bg-background-dark">
+<div class="container mx-auto px-4">
+<div class="text-center mb-16">
+<h2 class="text-3xl md:text-4xl font-black text-text-main dark:text-white mb-4">Why Choose Travel Solutions?</h2>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+<!-- Feature 1 -->
+<div class="flex flex-col items-center text-center p-6 bg-white dark:bg-gray-800/50 rounded-xl hover:shadow-lg transition-shadow border border-transparent hover:border-primary/20">
+<div class="w-16 h-16 rounded-full bg-primary/10 flex items-center justify-center text-primary mb-6">
+<span class="material-symbols-outlined text-3xl">savings</span>
+</div>
+<h3 class="text-lg font-bold text-text-main dark:text-white mb-3">Best Price Guaranteed</h3>
+<p class="text-sm text-text-muted dark:text-gray-400">We offer the most competitive prices without compromising on quality or experience.</p>
+</div>
+<!-- Feature 2 -->
+<div class="flex flex-col items-center text-center p-6 bg-white dark:bg-gray-800/50 rounded-xl hover:shadow-lg transition-shadow border border-transparent hover:border-primary/20">
+<div class="w-16 h-16 rounded-full bg-primary/10 flex items-center justify-center text-primary mb-6">
+<span class="material-symbols-outlined text-3xl">edit_note</span>
+</div>
+<h3 class="text-lg font-bold text-text-main dark:text-white mb-3">Customized Itineraries</h3>
+<p class="text-sm text-text-muted dark:text-gray-400">Tailor-made trips to suit your personal preferences, timeline, and budget perfectly.</p>
+</div>
+<!-- Feature 3 -->
+<div class="flex flex-col items-center text-center p-6 bg-white dark:bg-gray-800/50 rounded-xl hover:shadow-lg transition-shadow border border-transparent hover:border-primary/20">
+<div class="w-16 h-16 rounded-full bg-primary/10 flex items-center justify-center text-primary mb-6">
+<span class="material-symbols-outlined text-3xl">hotel</span>
+</div>
+<h3 class="text-lg font-bold text-text-main dark:text-white mb-3">Handpicked Hotels</h3>
+<p class="text-sm text-text-muted dark:text-gray-400">We personally verify every accommodation to ensure maximum comfort and safety.</p>
+</div>
+<!-- Feature 4 -->
+<div class="flex flex-col items-center text-center p-6 bg-white dark:bg-gray-800/50 rounded-xl hover:shadow-lg transition-shadow border border-transparent hover:border-primary/20">
+<div class="w-16 h-16 rounded-full bg-primary/10 flex items-center justify-center text-primary mb-6">
+<span class="material-symbols-outlined text-3xl">support_agent</span>
+</div>
+<h3 class="text-lg font-bold text-text-main dark:text-white mb-3">24/7 Support</h3>
+<p class="text-sm text-text-muted dark:text-gray-400">Our dedicated team is available round the clock to assist you during your journey.</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Testimonials -->
+<section class="py-20 bg-gray-50 dark:bg-background-dark/30 border-y border-gray-100 dark:border-gray-800" id="testimonials">
+<div class="container mx-auto px-4">
+<div class="text-center mb-16">
+<span class="text-primary font-bold uppercase tracking-wider text-sm mb-2 block">Testimonials</span>
+<h2 class="text-3xl md:text-4xl font-black text-text-main dark:text-white">What Our Travelers Say</h2>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+<!-- Review 1 -->
+<div class="bg-white dark:bg-gray-800 p-8 rounded-2xl shadow-sm relative">
+<span class="absolute top-6 right-6 text-6xl text-primary/10 font-serif leading-none">"</span>
+<div class="flex items-center gap-1 text-yellow-500 mb-6">
+<span class="material-symbols-outlined text-xl fill-current">star</span>
+<span class="material-symbols-outlined text-xl fill-current">star</span>
+<span class="material-symbols-outlined text-xl fill-current">star</span>
+<span class="material-symbols-outlined text-xl fill-current">star</span>
+<span class="material-symbols-outlined text-xl fill-current">star</span>
+</div>
+<p class="text-text-muted dark:text-gray-300 italic mb-6 leading-relaxed">"The Maldives trip was absolutely dreamlike. Every detail was taken care of, from the airport transfer to the surprise candlelight dinner. Highly recommended!"</p>
+<div class="flex items-center gap-4">
+<div class="w-12 h-12 rounded-full overflow-hidden bg-gray-200">
+<img alt="Portrait of Sarah Johnson" class="w-full h-full object-cover" data-alt="Portrait of Sarah Johnson" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAg5iogGAKpO-VzSAxt-PxEVCEGMz47Ky_QGBSqMHPHVBcThK8VVUYeU6G0ozG3mgUHc4DOztUadkw29aMc3LPORAOyWaJKEzuBuaN13mKWvrEHkLrbPaa12pPcdcW_jl8kOMhX_hOIadOVLYX5xXwL6_ZYbe9Jv6IvZhW08NNiA6eBApyS77gQoK2PlvDvLMwudwunRQr_KdysO-2xR5XGUV_odrkygtjYkrqyb6Gv8sVWfUjpHiKf0XcijwOulyBbrWKu-gMK9Fk"/>
+</div>
+<div>
+<h4 class="font-bold text-text-main dark:text-white text-sm">Sarah Johnson</h4>
+<span class="text-xs text-text-muted dark:text-gray-500">New York, USA</span>
+</div>
+</div>
+</div>
+<!-- Review 2 -->
+<div class="bg-white dark:bg-gray-800 p-8 rounded-2xl shadow-sm relative">
+<span class="absolute top-6 right-6 text-6xl text-primary/10 font-serif leading-none">"</span>
+<div class="flex items-center gap-1 text-yellow-500 mb-6">
+<span class="material-symbols-outlined text-xl fill-current">star</span>
+<span class="material-symbols-outlined text-xl fill-current">star</span>
+<span class="material-symbols-outlined text-xl fill-current">star</span>
+<span class="material-symbols-outlined text-xl fill-current">star</span>
+<span class="material-symbols-outlined text-xl fill-current">star</span>
+</div>
+<p class="text-text-muted dark:text-gray-300 italic mb-6 leading-relaxed">"Booking our honeymoon through Travel Solutions was the best decision. The support team was incredible when we needed to change our itinerary last minute."</p>
+<div class="flex items-center gap-4">
+<div class="w-12 h-12 rounded-full overflow-hidden bg-gray-200">
+<img alt="Portrait of Michael Chen" class="w-full h-full object-cover" data-alt="Portrait of Michael Chen" src="https://lh3.googleusercontent.com/aida-public/AB6AXuC2kJKWMxZAQeKvvup_-AXx-Ys5CJxNT_AtuYgMWdJcLQnYHmaFJ0xI5ArHrvMxUPEhdKCJa-dm0jhJIzZuN_qQXokY32lqxQ0UPAzq5D97DVn4OlhI-EFySQrtgLV7eqSSWSUwSYgNzbTarXkDV4YU8MhviROJtY3gpndZ0MKFGaiTBISqw_ADrjParPEgSsBZ7j30GbTs_oMu9D8QRaIDMjpMNTIsNeu9CLTzKhTTK6qwoO4FRuwiTWjLaJQjAy9MfoMze74XLy4"/>
+</div>
+<div>
+<h4 class="font-bold text-text-main dark:text-white text-sm">Michael Chen</h4>
+<span class="text-xs text-text-muted dark:text-gray-500">Toronto, Canada</span>
+</div>
+</div>
+</div>
+<!-- Review 3 -->
+<div class="bg-white dark:bg-gray-800 p-8 rounded-2xl shadow-sm relative">
+<span class="absolute top-6 right-6 text-6xl text-primary/10 font-serif leading-none">"</span>
+<div class="flex items-center gap-1 text-yellow-500 mb-6">
+<span class="material-symbols-outlined text-xl fill-current">star</span>
+<span class="material-symbols-outlined text-xl fill-current">star</span>
+<span class="material-symbols-outlined text-xl fill-current">star</span>
+<span class="material-symbols-outlined text-xl fill-current">star</span>
+<span class="material-symbols-outlined text-xl fill-current">star</span>
+</div>
+<p class="text-text-muted dark:text-gray-300 italic mb-6 leading-relaxed">"Excellent service and great value for money. The Dubai package exceeded our expectations. Will definitely be booking our next Europe trip with them."</p>
+<div class="flex items-center gap-4">
+<div class="w-12 h-12 rounded-full overflow-hidden bg-gray-200">
+<img alt="Portrait of Emma Wilson" class="w-full h-full object-cover" data-alt="Portrait of Emma Wilson" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCuED2tU0zwY_3n2NJj1-tGR4r1taxRTYHeVuHSbYqdar6iiseww11HZ3mop4TtPgVcZcUVfKSKlDyEHSVtxuBU_s6dbMhwsINkGX3PbMdmE6mShFRh3EvJLWuyO0lmMBFE18rEzRJfAGSRVMGg-A0tq0R0CZBmSz0Jw_HqovmhVp9O4HkFntGn3_wqwgUZ-NewXmxqjY1QUB3XXe4CAENG1r6TCeD5tqJ5uk-6CkXyegcF2WLQ3PbHCNj_RVQrs9PizYCzAau8Ov8"/>
+</div>
+<div>
+<h4 class="font-bold text-text-main dark:text-white text-sm">Emma Wilson</h4>
+<span class="text-xs text-text-muted dark:text-gray-500">London, UK</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- CTA Strip -->
+<section class="py-16 bg-gradient-to-r from-primary to-[#ff8c38] dark:from-primary-dark dark:to-orange-700">
+<div class="container mx-auto px-4 flex flex-col md:flex-row items-center justify-between gap-8">
+<div class="text-center md:text-left">
+<h2 class="text-3xl md:text-4xl font-black text-white mb-2">Ready To Plan Your Dream Vacation?</h2>
+<p class="text-white/90 text-lg font-medium">Let our experts craft the perfect itinerary for you today.</p>
+</div>
+<button class="shrink-0 bg-white text-primary font-bold px-8 py-4 rounded-lg shadow-lg hover:bg-gray-50 transition-colors text-base md:text-lg">
+                Get Free Consultation
+            </button>
+</div>
+</section>
+<!-- Contact Section -->
+<section class="py-20 bg-background-light dark:bg-background-dark" id="contact">
+<div class="container mx-auto px-4">
+<div class="grid grid-cols-1 lg:grid-cols-2 gap-12 lg:gap-20">
+<!-- Contact Info -->
+<div class="flex flex-col justify-center">
+<span class="text-primary font-bold uppercase tracking-wider text-sm mb-2 block">Get in Touch</span>
+<h2 class="text-3xl md:text-4xl font-black text-text-main dark:text-white mb-6">We'd Love To Hear From You</h2>
+<p class="text-text-muted dark:text-gray-300 mb-10 text-lg leading-relaxed">Have a question or want to book a trip? Reach out to us through any of these channels, and our team will get back to you shortly.</p>
+<div class="space-y-6">
+<div class="flex items-start gap-4">
+<div class="w-10 h-10 rounded-full bg-primary/10 flex items-center justify-center text-primary shrink-0 mt-1">
+<span class="material-symbols-outlined">location_on</span>
+</div>
+<div>
+<h4 class="font-bold text-text-main dark:text-white text-lg">Visit Us</h4>
+<p class="text-text-muted dark:text-gray-400">123 Travel Lane, Suite 500<br/>New York, NY 10001</p>
+</div>
+</div>
+<div class="flex items-start gap-4">
+<div class="w-10 h-10 rounded-full bg-primary/10 flex items-center justify-center text-primary shrink-0 mt-1">
+<span class="material-symbols-outlined">call</span>
+</div>
+<div>
+<h4 class="font-bold text-text-main dark:text-white text-lg">Call Us</h4>
+<p class="text-text-muted dark:text-gray-400">+1 (555) 123-4567</p>
+</div>
+</div>
+<div class="flex items-start gap-4">
+<div class="w-10 h-10 rounded-full bg-primary/10 flex items-center justify-center text-primary shrink-0 mt-1">
+<span class="material-symbols-outlined">mail</span>
+</div>
+<div>
+<h4 class="font-bold text-text-main dark:text-white text-lg">Email Us</h4>
+<p class="text-text-muted dark:text-gray-400">hello@travelsolutions.com</p>
+</div>
+</div>
+</div>
+</div>
+<!-- Contact Form -->
+<div class="bg-white dark:bg-gray-800 p-8 md:p-10 rounded-2xl shadow-lg border border-gray-100 dark:border-gray-700">
+<form action="#" class="space-y-5">
+<div class="grid grid-cols-1 md:grid-cols-2 gap-5">
+<div class="space-y-1">
+<label class="text-sm font-bold text-text-main dark:text-gray-300" for="name">Name</label>
+<input class="w-full rounded-lg border-gray-300 dark:border-gray-600 bg-gray-50 dark:bg-gray-700 text-text-main dark:text-white focus:ring-primary focus:border-primary p-3 text-sm" id="name" placeholder="John Doe" type="text"/>
+</div>
+<div class="space-y-1">
+<label class="text-sm font-bold text-text-main dark:text-gray-300" for="email">Email</label>
+<input class="w-full rounded-lg border-gray-300 dark:border-gray-600 bg-gray-50 dark:bg-gray-700 text-text-main dark:text-white focus:ring-primary focus:border-primary p-3 text-sm" id="email" placeholder="john@example.com" type="email"/>
+</div>
+</div>
+<div class="space-y-1">
+<label class="text-sm font-bold text-text-main dark:text-gray-300" for="destination">Preferred Destination</label>
+<select class="w-full rounded-lg border-gray-300 dark:border-gray-600 bg-gray-50 dark:bg-gray-700 text-text-main dark:text-white focus:ring-primary focus:border-primary p-3 text-sm" id="destination">
+<option disabled="" selected="" value="">Select a destination</option>
+<option value="maldives">Maldives</option>
+<option value="europe">Europe</option>
+<option value="dubai">Dubai</option>
+<option value="bali">Bali</option>
+<option value="kashmir">Kashmir</option>
+<option value="thailand">Thailand</option>
+<option value="other">Other</option>
+</select>
+</div>
+<div class="space-y-1">
+<label class="text-sm font-bold text-text-main dark:text-gray-300" for="message">Message</label>
+<textarea class="w-full rounded-lg border-gray-300 dark:border-gray-600 bg-gray-50 dark:bg-gray-700 text-text-main dark:text-white focus:ring-primary focus:border-primary p-3 text-sm" id="message" placeholder="Tell us about your dream trip..." rows="4"></textarea>
+</div>
+<button class="w-full bg-primary hover:bg-primary-dark text-white font-bold py-3.5 rounded-lg transition-colors shadow-lg shadow-primary/25" type="button">
+                            Send Inquiry
+                        </button>
+</form>
+</div>
+</div>
+</div>
+</section>
+<!-- Footer -->
+<footer class="bg-[#1a110a] text-white pt-16 pb-8 border-t border-white/5">
+<div class="container mx-auto px-4">
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-12 mb-12">
+<!-- Brand -->
+<div class="space-y-4">
+<div class="flex items-center gap-2">
+<div class="flex items-center justify-center w-8 h-8 rounded-lg bg-primary text-white">
+<span class="material-symbols-outlined text-xl">travel_explore</span>
+</div>
+<span class="text-xl font-bold">Travel Solutions</span>
+</div>
+<p class="text-gray-400 text-sm leading-relaxed">
+                        Making your travel dreams a reality with premium packages and unmatched service. Discover the world with confidence.
+                    </p>
+<div class="flex gap-4 pt-2">
+<a class="w-10 h-10 rounded-full bg-white/10 hover:bg-primary flex items-center justify-center transition-colors" href="#">
+<span class="material-symbols-outlined text-lg">public</span>
+</a>
+<a class="w-10 h-10 rounded-full bg-white/10 hover:bg-primary flex items-center justify-center transition-colors" href="#">
+<span class="material-symbols-outlined text-lg">photo_camera</span>
+</a>
+<a class="w-10 h-10 rounded-full bg-white/10 hover:bg-primary flex items-center justify-center transition-colors" href="#">
+<span class="material-symbols-outlined text-lg">alternate_email</span>
+</a>
+</div>
+</div>
+<!-- Quick Links -->
+<div>
+<h4 class="text-lg font-bold mb-6">Quick Links</h4>
+<ul class="space-y-3">
+<li><a class="text-gray-400 hover:text-primary text-sm transition-colors" href="#">Home</a></li>
+<li><a class="text-gray-400 hover:text-primary text-sm transition-colors" href="#about">About Us</a></li>
+<li><a class="text-gray-400 hover:text-primary text-sm transition-colors" href="#packages">Packages</a></li>
+<li><a class="text-gray-400 hover:text-primary text-sm transition-colors" href="#testimonials">Testimonials</a></li>
+<li><a class="text-gray-400 hover:text-primary text-sm transition-colors" href="#contact">Contact</a></li>
+</ul>
+</div>
+<!-- Destinations -->
+<div>
+<h4 class="text-lg font-bold mb-6">Top Destinations</h4>
+<ul class="space-y-3">
+<li><a class="text-gray-400 hover:text-primary text-sm transition-colors" href="#">Maldives</a></li>
+<li><a class="text-gray-400 hover:text-primary text-sm transition-colors" href="#">Europe Tour</a></li>
+<li><a class="text-gray-400 hover:text-primary text-sm transition-colors" href="#">Dubai City</a></li>
+<li><a class="text-gray-400 hover:text-primary text-sm transition-colors" href="#">Thailand Beach</a></li>
+<li><a class="text-gray-400 hover:text-primary text-sm transition-colors" href="#">Bali Retreat</a></li>
+</ul>
+</div>
+<!-- Newsletter -->
+<div>
+<h4 class="text-lg font-bold mb-6">Newsletter</h4>
+<p class="text-gray-400 text-sm mb-4">Subscribe for latest updates and exclusive offers.</p>
+<div class="flex gap-2">
+<input class="w-full bg-white/5 border border-white/10 rounded-lg px-4 py-2 text-sm focus:outline-none focus:border-primary text-white" placeholder="Your Email" type="email"/>
+<button class="bg-primary hover:bg-primary-dark text-white px-4 rounded-lg transition-colors">
+<span class="material-symbols-outlined">send</span>
+</button>
+</div>
+</div>
+</div>
+<div class="pt-8 border-t border-white/10 flex flex-col md:flex-row justify-between items-center gap-4">
+<p class="text-gray-500 text-sm">© 2023 Travel Solutions. All rights reserved.</p>
+<div class="flex gap-6">
+<a class="text-gray-500 hover:text-white text-sm" href="#">Privacy Policy</a>
+<a class="text-gray-500 hover:text-white text-sm" href="#">Terms of Service</a>
+</div>
+</div>
+</div>
+</footer>
+</body></html>
